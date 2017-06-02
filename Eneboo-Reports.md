@@ -5,7 +5,7 @@ Para usar Eneboo-Reports necesitamos lo siguiente:
 
 1. [Aplicar a nuestro código las extensiones de eneboo-repots](#1-aplicar-las-extensiones-de-eneboo-reports)
 2. [Instalar Java SDK](#2-instalar-java-sdk) (javac es necesario para "compilar" los reportes).
-3. [Las librerías y el ejecutable .jar del proyecto eneboo-reports](#3-la-librería-y-el ejecutable-eneboo-reports)
+3. [Las librerías y el ejecutable .jar del proyecto eneboo-reports](#3-la-librería-y-el-ejecutable-eneboo-reports)
 4. [Plantillas .jrxml para cada informe que se quiera generar con eneboo-reports](#4-plantillas-jrxml-para-eneboo-reports)
 5. [Configurar eneboo-reports](#5-configurar-eneboo-reports)
 
