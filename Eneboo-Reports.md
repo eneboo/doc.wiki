@@ -109,7 +109,7 @@ P.ej. la ruta a las plantillas para facturas a cliente puede ser esta:
 
 # 5. Configurar eneboo-reports:
 
-En eneboo, menú Facturación > Informes > Datos generales, en la pestaña 'Jasper Plgin' configuramos lo siguiente:
+En eneboo, menú Facturación > Informes > Datos generales, en la pestaña 'Jasper Plugin' configuramos lo siguiente:
 
 - Ruta a los informes: Es la ruta a la carpeta 'informes' donde colocamos las plantillas .jrxml (en el punto 4)
 
