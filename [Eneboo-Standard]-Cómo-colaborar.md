@@ -1,6 +1,6 @@
 Este manual lo han creado miembros de la [Comunidad Eneboo](http://www.eneboo.org). Si deseas completarlo, este capítulo te interesa. ¿Crees que no tienes suficientes conocimientos técnicos? No te preocupes, verás que es muy fácil. ¡Anímate a colaborar!
 
-# Guía rápida de edición del wiki de GitHub
+# Guía rápida de edición del wiki de GitHub.
 Como puedes ver, este manual está publicado en el wiki de GitHub. Es una herramienta sencilla, intuitiva y muy fácil de usar. En este apartado mostraremos cómo utilizar las opciones que se usan para la edición de este manual. Puedes encontrar un manual más completo [aquí](http://www.adictosaltrabajo.com/tutoriales/tutoriales.php?pagina=githubWiki), aunque esta documentación está algo desactualizada.
 
 ## Pídenos permiso
