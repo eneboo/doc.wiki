@@ -1,9 +1,10 @@
+Los asientos predefinidos son plantillas que te permiten de forma rapida rellenar aquellos asientos mas comunes para tu contabilidad. Lo encuentras en Area Financiera -> Principal -> Asientos predefinidos.
+
 ## Asientos Nominas 
 * Debe
-* Subcuenta >  Establecer> 4650000000
+* Subcuenta >  Establecer> 64000000 (Sueldos y salarios)
 * Importe > pedir
 * Concepto > Establecer > "Pago Nomina"
-* Contrapartida > Establecer > 5720000000
 
 * Haber
 * Subcuenta> Establecer > 5720000000
@@ -11,7 +12,7 @@
 * Concepto > Ultimo
 * Documento > Ultimo
 
-## Alquiler 
+## Ingresos por Alquiler 
 * Debe
 * Subcuenta >  Establecer> 4400000000
 * Importe > pedir  (Definir=Base)
