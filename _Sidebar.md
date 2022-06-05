@@ -20,6 +20,6 @@
 
 --
 ### Área técnica:
-* [Compilar el motor](Compilar el motor)
+* [[Compilar el motor|Compilar el motor]]
 * [EnebooTools](EnebooTools)
-* [Bancos](Lista de Bancos por defecto)
+* [[Bancos|Lista de Bancos por defecto]]
